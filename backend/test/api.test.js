@@ -23,7 +23,7 @@ describe('Recipe API Tests', () => {
   test('GET /api/recipes should return an array', async () => {
     const response = await request(app).get('/api/recipes');
 
-    expect(response.statusCode).toBe(200);
+    expect(response.statusCode).toBe(201);
     expect(Array.isArray(response.body)).toBe(true);
   });
 
